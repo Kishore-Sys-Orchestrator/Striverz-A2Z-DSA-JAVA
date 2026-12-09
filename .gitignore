@@ -1,0 +1,7 @@
+@"
+out/
+*.class
+*.txt
+.idea/
+*.iml
+"@ | Out-File -FilePath .gitignore -Encoding utf8
