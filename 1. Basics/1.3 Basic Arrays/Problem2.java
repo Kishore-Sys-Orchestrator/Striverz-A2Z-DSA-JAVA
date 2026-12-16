@@ -18,6 +18,7 @@ public class Problem2{
 		Scanner in = new Scanner(System.in);
 		List<Integer> ls = new ArrayList<>();
 		System.out.print("Enter the elements (after you entered all the elements enter any letter): ");
+		
 		for(; in.hasNextInt();){
 			ls.add(in.nextInt());
 		}
