@@ -1,3 +1,4 @@
+//Sum of elements of an array.
 import java.util.Scanner;
 import java.util.List;
 import java.util.ArrayList;
